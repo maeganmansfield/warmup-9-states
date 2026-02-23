@@ -1,0 +1,24 @@
+html {background-color:bisque}
+
+.main-nav-link {font-size: 20px;}
+
+
+.main-nav-link{text-decoration: none;}
+
+
+.main-nav-link:visited{color: black;}
+
+.main-nav-link:hover{color: rgb(104, 192, 46);text-decoration: underline;}
+
+.main-nav-link:active{color: azure;}
+
+.main-nav-link:focus{color: deeppink;}
+
+.site-id{background-color: aliceblue;
+padding: 20px; transition: all 500ms;
+}
+
+.site-id:hover{background-color: aquamarine; padding: 0px;
+
+}
+
